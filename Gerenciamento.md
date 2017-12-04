@@ -1,5 +1,18 @@
 # Gerenciamento 
-[Disponibilidade da Equipe](https://docs.google.com/a/recife.ifpe.edu.br/spreadsheets/d/1uAGPVNY3xPaL5KyJHft1kOnpeGQfi754X1WVnEOe_iQ/edit?usp=sharing)
+
+Desenvolvida:
+
+* Testes unitários concluidos;
+* Versionado no Git;
+
+Revisada:
+
+* Código revisado;
+* Testes exploratórios concluídos com êxito;
+
+Aprovada:
+
+* Funcionalidades homologadas pelo cliente;
 
 
 
